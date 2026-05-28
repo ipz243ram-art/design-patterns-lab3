@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="da7e0dfd-c8cf-494b-9e78-d1f6764a1614" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../../MobileLabs/lab3Mobile/App.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../MobileLabs/lab4/App.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../MobileLabs/lab5/App.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../MobileLabs/lab5/app/(app)/_layout.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../MobileLabs/lab5/app/(app)/details/[id].jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../MobileLabs/lab5/app/(app)/index.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../MobileLabs/lab5/app/(auth)/login.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../MobileLabs/lab5/app/(auth)/register.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../MobileLabs/lab5/app/+not-found.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../MobileLabs/lab5/app/_layout.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../MobileLabs/lab5/context/AuthContext.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../MobileLabs/lab5/data/products.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../MobileLabs/lab5/img.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../MobileLabs/lab5/img_2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/index.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task1-adapter.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task2-decorator.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task3-bridge.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task4-proxy.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task5-composite.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task6-flyweight.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tsconfig.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../labsNode.js/lab3_ts/jest.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../labsNode.js/lab4_ts/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../labsNode.js/lab4_ts/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../labsNode.js/lab4_ts/jest.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../labsNode.js/lab4_ts/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../labsNode.js/lab4_ts/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../labsNode.js/lab4_ts/src/app.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../labsNode.js/lab4_ts/src/config/database.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../labsNode.js/lab4_ts/src/middleware/index.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../labsNode.js/lab4_ts/src/models/gadget.model.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../labsNode.js/lab4_ts/src/routes/gadget.routes.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../labsNode.js/lab4_ts/src/schemas/gadget.schema.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../labsNode.js/lab4_ts/src/server.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../labsNode.js/lab4_ts/src/storage/gadget.storage.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../labsNode.js/lab4_ts/tests/gadget.test.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../labsNode.js/lab4_ts/tests/setup.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../labsNode.js/lab4_ts/tsconfig.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../labsNode.js/lab4_ts/ЗвітЛаб4.РудницькийNode.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../labsNode.js/lab5_ts/.dockerignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../labsNode.js/lab5_ts/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../labsNode.js/lab5_ts/compose.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../MobileLabs/lab1/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../../MobileLabs/lab1/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../labs Node.js/lab1_ts/src/index.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../labs Node.js/lab1_ts/src/main.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../labsNode.js/lab2_ts/jest.config.js" beforeDir="false" afterPath="$PROJECT_DIR$/../../labsNode.js/lab2_ts/jest.config.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../labsNode.js/lab2_ts/src/index.test.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../../labsNode.js/lab2_ts/src/index.test.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../labsNode.js/lab2_ts/src/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../../labsNode.js/lab2_ts/src/index.ts" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="TypeScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 4
+}]]></component>
+  <component name="ProjectId" id="3ELm9cXmmJo9eQ7y530tvSkFrr0" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Node.js.task1-adapter.ts.executor": "Run",
+    "Node.js.task2-decorator.ts.executor": "Run",
+    "Node.js.task3-bridge.ts.executor": "Run",
+    "Node.js.task4-proxy.ts.executor": "Run",
+    "Node.js.task5-composite.ts.executor": "Run",
+    "Node.js.task6-flyweight.ts.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "ts.external.directory.path": "C:\\Users\\frykt\\source\\repos\\labsKPZ\\Lab3KPZ\\node_modules\\typescript\\lib",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-76f8388c3a79-JavaScript-WS-243.24978.60" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="da7e0dfd-c8cf-494b-9e78-d1f6764a1614" name="Changes" comment="" />
+      <created>1779966074458</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1779966074458</updated>
+      <workItem from="1779966075495" duration="1630000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
